@@ -1,0 +1,16 @@
+# Episode Index
+
+## Book 1
+- [[Episode 1]]
+- [[Episode 2]]
+
+## How to Use
+Each episode page should include:
+- Date of class
+- Date aired
+- Citation for covered section
+- Tony's summary
+- Main topics discussed
+- Key quotes
+- Mentioned themes, motifs, questions, and ExLOTR memes
+- Cross-references to other episodes
