@@ -4,6 +4,7 @@ Welcome to our collaborative archive!
 
 ## Quick Links
 - [[Episode Index]]
+### Themes & analysis
 - [[Character Analysis]]
 - [[Themes and Motifs]]
 
