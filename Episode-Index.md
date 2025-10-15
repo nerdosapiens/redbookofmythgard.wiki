@@ -1,8 +1,12 @@
 # Episode Index
 
 ## Book 1
+
+### Chapter 1: A Long-Expected Party
 - [[Episode 1]]
 - [[Episode 2]]
+
+
 - [[Episode 350]]
 
 ## How to Use
