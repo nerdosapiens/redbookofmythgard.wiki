@@ -1,7 +1,7 @@
 # Episode Index
 
 <details>
-<summary><h2> Book 1 </h2></summary>
+<summary><h3> Book 1 </h3></summary>
 
 <details>
 <summary> Chapter 1: A Long-Expected Party </summary>
