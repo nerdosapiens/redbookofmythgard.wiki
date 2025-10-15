@@ -1,6 +1,6 @@
 # Episode Index
-<details> <summary><h2> Book 1 </h2></summary>
-<details> <summary><h3> Chapter 1: A Long-Expected Party </h3></summary>
+<details> <summary><h5> Book 1 </h5></summary>
+<details> <summary><h6> Chapter 1: A Long-Expected Party </h6></summary>
 
 [[Episode 1]]  
 [[Episode 2]]  
