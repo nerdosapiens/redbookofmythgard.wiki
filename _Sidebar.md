@@ -1,3 +1,4 @@
+h1, h2, h3 {margin: 0;}
 # Episode Index
 <details> <summary><h3> Book One </h3></summary>
 <details> <summary> Chapter 1: A Long-Expected Party </summary>
