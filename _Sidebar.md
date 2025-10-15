@@ -1,10 +1,10 @@
 # Episode Index
 
 <details>
-<summary><h3> Book 1 </h3></summary>
+<summary><h2> Book 1 </h2></summary>
 
 <details>
-<summary> Chapter 1: A Long-Expected Party </summary>
+<summary><h3> Chapter 1: A Long-Expected Party </h3></summary>
 
 [[Episode 1]]  
 [[Episode 2]]  
@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary> Chapter 2: A Shadow of the Past </summary>
+<summary><h3> Chapter 2: A Shadow of the Past </h3></summary>
 
 [[Episode 4]]  
 [[Episode 5]]  
