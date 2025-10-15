@@ -1,5 +1,5 @@
 <h1><margin: 0;> Episode Index </h1>
-<details> <summary><h3> Book One </h3></summary>
+<details> <summary><h3><margin: 0;> Book One </h3></summary>
 <details> <summary> Chapter 1: A Long-Expected Party </summary>
 
 [[Episode 1]]  
@@ -16,7 +16,7 @@
 </details>
 </details>
 
-<details> <summary><h3> Book Two </h3></summary>
+<details> <summary><h3><margin: 0;> Book Two </h3></summary>
 <details> <summary> Chapter 1: Many Meetings </summary>
 
 [[Episode 94]]  
